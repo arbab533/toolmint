@@ -1,2 +1,13 @@
 uploads/tmp/*
 !uploads/tmp/.gitkeep
+
+# Secrets
+config.local.php
+.env
+.env.*
+
+# Composer dependencies (run: composer install)
+vendor/
+
+# Vercel
+.vercel
