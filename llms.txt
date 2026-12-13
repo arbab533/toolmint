@@ -1,0 +1,5 @@
+# ToolMint
+
+> Free online tools for images, PDFs, SEO, text, and calculators. No signup. Direct answers on every tool page.
+
+This file is generated live at /tools/llms.txt (llms.php). Use that URL for the full tool list and answers.

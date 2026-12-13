@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /api/
+Disallow: /uploads/
+Disallow: /vendor/
+Disallow: /includes/
+
+Sitemap: /tools/sitemap.xml
